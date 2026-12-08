@@ -1,23 +1,3 @@
-- [X] Portfolio setup/placeholder
-  - [X] Footer pb
-  - [X] Under Header pb
-  - [X] Lazy + Loader
-  - [X] Layout
-  - [X] NotFound
-  - [X] Data	
-    - [X] ACO
-    - [X] Kuramoto
-    - [X] Prana JDR
-    - [X] Praierie Gourmandes du Morvan
-  - [X] page CV
-    - [X] A propos
-    - [X] Experience
-    - [X] Fromation
-    - [X] Compétences
-    - [X] Interets 
-  - [X] Correction description / Titles
-  - [X] Responsive project Detail
-
 - [ ] Github Pages
   - [ ] Photo de profile
   - [ ] Add Chunk for JSON data (snippet, project, etc.)
@@ -30,14 +10,16 @@
   - [ ] MAJ le sitemap.xml
   - [ ] LinkedIn
   - [ ] Nullable "demoUrl" & "repoUrl"
-  - [ ] Nullable screenshots "oops no screenshots"
+  - [ ] Nullable screenshots / "oops no screenshots"
   - [ ] Use React Markdown for better project description
   - [ ] Use tags for project recommandations
   - [ ] Have "maintenance" status to projects
-  - [ ] Have "colaboration" to projects (ElPotato & Synix)
+  - [ ] Have "collaboration" to projects (ElPotato & Synix)
+  - [ ] Replace HighlightJS with ShikiJS
+  - [ ] Add translation using i18n
+  - [ ] Lucide icons
 
 - [ ] Migrate to Vercel for Backend
-
 - [ ] Vercel
   - [ ] Markdown -> PDF exporter for CV
   - [ ] Make content of Projects way more detailed with code blocks and more
